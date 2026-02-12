@@ -1,4 +1,4 @@
-# powerbi-sales-dashboard
+# sales-analytics-dashboard
 Sales analysis dashboard developed in Power BI
 
 -----------------------------------------------------------------------------
